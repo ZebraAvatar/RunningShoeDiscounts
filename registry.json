@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-11-28",
+  "_updated": "2026-11-29",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -34,7 +34,8 @@
         "2026-11-25: curl 406 again; WebFetch of catpage-ALTRAMS.html and Paradigm 8 PDP worked. Grid struck prices carry an asterisk footnote ('based on MSRP or Original Selling Price'); PDP shows no struck price. Paradigm 8 PDP: Black/White only US 10.0 D in stock.",
         "2026-11-26: curl 406; WebFetch of catpage-ALTRAMS.html worked and lists Torin 8 / Olympus 6 clearance with struck prices; Paradigm 8 no longer on the grid and PDP descpage-ALPA8W3.html returned 404. Promo drawer 'Black Friday Sales & Gifting! 16 Offers' lists brand offers (HOKA Bondi 9, Saucony, New Balance) - candidate lead for brand pages.",
         "2026-11-27: curl 406; WebFetch of catpage-ALTRAMS.html worked: grid has 'Sale -30%' tags with 'Sale Ends December 6' (Escalante 5, FWD VIA 2, Lone Peak 9+, Lone Peak 9) plus Clearance tags. PDPs show size selector with stock counts but no struck price; grid carries the struck price. Size stock is per colorway.",
-        "2026-11-28: curl 406 (no raw snapshot possible); WebFetch of catpage-ALTRAMS.html and PDPs worked. PDP URL pattern: Escalante 5 descpage-AESC5M0..M5, FWD VIA 2 descpage-AFV02M1..M5 / AFV2M0..M2, Lone Peak 9+ descpage-AMLP9M4..M8. PDP size table shows width rows (D, 2E); stock cell may print a count, '4+', or a date/'15 Days' for unstocked sizes. Page carries Black Friday drawer offers for Saucony (25-58%), New Balance (up to 56%), HOKA Bondi 9 (20%): candidate leads for brand pages."
+        "2026-11-28: curl 406 (no raw snapshot possible); WebFetch of catpage-ALTRAMS.html and PDPs worked. PDP URL pattern: Escalante 5 descpage-AESC5M0..M5, FWD VIA 2 descpage-AFV02M1..M5 / AFV2M0..M2, Lone Peak 9+ descpage-AMLP9M4..M8. PDP size table shows width rows (D, 2E); stock cell may print a count, '4+', or a date/'15 Days' for unstocked sizes. Page carries Black Friday drawer offers for Saucony (25-58%), New Balance (up to 56%), HOKA Bondi 9 (20%): candidate leads for brand pages.",
+        "2026-11-29: curl 406 again; WebFetch of catpage-ALTRAMS.html worked. Grid now also lists Experience Flow 3 and Lone Peak 9 at Sale -30% ($101.50/$145.00*). PDPs worked: Escalante 5 AESC5M0, FWD VIA 2 AFV02M1, Lone Peak 9+ AMLP9M4 (URL slug Altra_Lone_Peak_9_Plus). Guessed PDP URLs descpage-AEF3M0 and descpage-AMLP9M0 returned 404; find real codes from grid links."
       ]
     },
     {

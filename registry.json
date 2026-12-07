@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-06",
+  "_updated": "2026-12-07",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -41,7 +41,8 @@
         "2026-12-03: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, AEF3M03, ALP9M01 worked. Drawer now 'Cyber Week Sales & Gifting! 9 Offers' (Puma Fast-R Nitro Elite $100 off, HOKA Bondi 9 20%, up to 56% New Balance). Grid also lists Torin 9, Vanish Carbon 3, Lone Peak 10+ (Pre-Order) at list price. PDP shows no struck price.",
         "2026-12-04: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, AEF3M03, ALP9M01 worked (PDP slugs Altra_Escalante_5, Altra_FWD_VIA_2, Altra_Lone_Peak_9_Plus, Altra_Experience_Flow_3, Altra_Lone_Peak_9). Drawer now 'Cyber Week Sales & Gifting! 8 Offers'. Grid also lists Escalante Racer with no products.",
         "2026-12-05: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, AEF3M03, ALP9M01 worked. Experience Flow 3 grid and PDP now $144.95 with no sale tag. Escalante 5 PDP AESC5M3 (Birch) lists only 9.5 D. Drawer 'Cyber Week Sales & Gifting! 8 Offers'.",
-        "2026-12-06: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, ALP9M01 worked. Grid unchanged in prices/tags; drawer 'Cyber Week Sales & Gifting! 8 Offers'. PDP lists only widths D."
+        "2026-12-06: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, ALP9M01 worked. Grid unchanged in prices/tags; drawer 'Cyber Week Sales & Gifting! 8 Offers'. PDP lists only widths D.",
+        "2026-12-07: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, ALP9M01 worked. Grid prices/tags unchanged; drawer 'Cyber Week Sales & Gifting! 8 Offers'. PDPs print 'Sale Ends December 6 See Details'."
       ]
     },
     {
@@ -65,7 +66,8 @@
         "2026-12-03: same URL HTTP 200 (2.1 MB), snapshot saved; /opt/pw-browsers absent.",
         "2026-12-04: same URL HTTP 200 (2.1 MB), title still Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
         "2026-12-05: same URL HTTP 200 (2.1 MB), title still Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
-        "2026-12-06: same URL HTTP 200 (2.1 MB), snapshot saved; /opt/pw-browsers absent."
+        "2026-12-06: same URL HTTP 200 (2.1 MB), snapshot saved; /opt/pw-browsers absent.",
+        "2026-12-07: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent."
       ]
     },
     {
@@ -84,7 +86,8 @@
         "2026-12-01: curl HTTP 403.",
         "2026-12-04: curl HTTP 403.",
         "2026-12-05: curl HTTP 403.",
-        "2026-12-06: curl HTTP 403."
+        "2026-12-06: curl HTTP 403.",
+        "2026-12-07: curl HTTP 403."
       ]
     },
     {
@@ -112,7 +115,8 @@
         "2026-12-03: curl HTTP 403.",
         "2026-12-04: curl HTTP 403.",
         "2026-12-05: curl HTTP 403.",
-        "2026-12-06: curl HTTP 403."
+        "2026-12-06: curl HTTP 403.",
+        "2026-12-07: curl HTTP 403."
       ]
     },
     {
@@ -163,7 +167,8 @@
         "2026-12-03: curl HTTP 403.",
         "2026-12-04: curl HTTP 406.",
         "2026-12-05: curl HTTP 406.",
-        "2026-12-06: curl HTTP 403."
+        "2026-12-06: curl HTTP 403.",
+        "2026-12-07: curl HTTP 406 (11.7 KB body saved)."
       ]
     },
     {

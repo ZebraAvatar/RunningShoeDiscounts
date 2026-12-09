@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-08",
+  "_updated": "2026-12-09",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -43,7 +43,8 @@
         "2026-12-05: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, AEF3M03, ALP9M01 worked. Experience Flow 3 grid and PDP now $144.95 with no sale tag. Escalante 5 PDP AESC5M3 (Birch) lists only 9.5 D. Drawer 'Cyber Week Sales & Gifting! 8 Offers'.",
         "2026-12-06: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, ALP9M01 worked. Grid unchanged in prices/tags; drawer 'Cyber Week Sales & Gifting! 8 Offers'. PDP lists only widths D.",
         "2026-12-07: curl 406; WebFetch of catpage-ALTRAMS.html and PDPs AESC5M3, AFV02M5, AMLP9M8, ALP9M01 worked. Grid prices/tags unchanged; drawer 'Cyber Week Sales & Gifting! 8 Offers'. PDPs print 'Sale Ends December 6 See Details'.",
-        "2026-12-08: curl 406; WebFetch of catpage-ALTRAMS.html and Paradigm 8 PDP descpage-ALPA8W1.html worked. Grid: the 'Sale -30%' tags and 'Sale Ends December 6' text are gone, Escalante 5, FWD VIA 2, Lone Peak 9+, Lone Peak 9 all at list price with no struck price. Clearance tags remain (Torin 8 -31%/-43%, Olympus 6 -56%) and Paradigm 8 White/Black is back on grid at Clearance -53% (descpage-ALPA8W1; earlier code ALPA8W3 404s). Drawer now 'December Deals & Gifting! 9 Offers'; header 'Shop December Deals'. Paradigm 8 PDP lists only D 10.0 (In Stock: 1), no struck price."
+        "2026-12-08: curl 406; WebFetch of catpage-ALTRAMS.html and Paradigm 8 PDP descpage-ALPA8W1.html worked. Grid: the 'Sale -30%' tags and 'Sale Ends December 6' text are gone, Escalante 5, FWD VIA 2, Lone Peak 9+, Lone Peak 9 all at list price with no struck price. Clearance tags remain (Torin 8 -31%/-43%, Olympus 6 -56%) and Paradigm 8 White/Black is back on grid at Clearance -53% (descpage-ALPA8W1; earlier code ALPA8W3 404s). Drawer now 'December Deals & Gifting! 9 Offers'; header 'Shop December Deals'. Paradigm 8 PDP lists only D 10.0 (In Stock: 1), no struck price.",
+        "2026-12-09: curl (browser UA) HTTP 403 (no raw snapshot); WebFetch of catpage-ALTRAMS.html worked. Paradigm 8 White/Black now 'Clearance -64%' $59.88/$170.00*, Olympus 6 -67% ($59.88/$185.00*), Torin 8 -31%/-43%. PDP descpage-ALPA8W1.html (link taken from grid) returned HTTP 404, sizes unreadable. Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'. Grid has 107 shoes incl. Torin 9, Vanish, Timp, Mont Blanc at list price."
       ]
     },
     {
@@ -69,7 +70,8 @@
         "2026-12-05: same URL HTTP 200 (2.1 MB), title still Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
         "2026-12-06: same URL HTTP 200 (2.1 MB), snapshot saved; /opt/pw-browsers absent.",
         "2026-12-07: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
-        "2026-12-08: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent."
+        "2026-12-08: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
+        "2026-12-09: same URL HTTP 200 (2.1 MB); snapshot saved; /opt/pw-browsers absent."
       ]
     },
     {
@@ -90,7 +92,8 @@
         "2026-12-05: curl HTTP 403.",
         "2026-12-06: curl HTTP 403.",
         "2026-12-07: curl HTTP 403.",
-        "2026-12-08: curl HTTP 403 (mens-running-shoes~2 URL), body saved."
+        "2026-12-08: curl HTTP 403 (mens-running-shoes~2 URL), body saved.",
+        "2026-12-09: curl HTTP 403, body saved."
       ]
     },
     {
@@ -120,7 +123,8 @@
         "2026-12-05: curl HTTP 403.",
         "2026-12-06: curl HTTP 403.",
         "2026-12-07: curl HTTP 403.",
-        "2026-12-08: curl HTTP 403."
+        "2026-12-08: curl HTTP 403.",
+        "2026-12-09: curl HTTP 403, body saved."
       ]
     },
     {
@@ -173,7 +177,8 @@
         "2026-12-05: curl HTTP 406.",
         "2026-12-06: curl HTTP 403.",
         "2026-12-07: curl HTTP 406 (11.7 KB body saved).",
-        "2026-12-08: curl HTTP 403 (768 B body saved)."
+        "2026-12-08: curl HTTP 403 (768 B body saved).",
+        "2026-12-09: curl HTTP 403 (768 B body saved)."
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "_comment": "Cache of running-press review dates. These facts never change, so never look one up twice. confidence=verified means a source URL was confirmed in-session; confidence=carried means inherited from prior board prose with no source \u2014 re-verify before relying on it.",
-  "_updated": "2026-12-09",
+  "_updated": "2026-12-10",
   "models": {
     "Topo Athletic Specter 2": {
       "pub": "Believe in the Run",
@@ -176,6 +176,12 @@
       "date": "2026-02",
       "confidence": "verified",
       "note": "month from URL path roadtrailrun.com/2026/02/altra-experience-flow-3-multi-tester.html; also Doctors of Running 2026, RunRepeat, BITR"
+    },
+    "Altra Escalante Racer 2": {
+      "pub": "RunRepeat",
+      "date": "2025-03-25",
+      "confidence": "verified",
+      "note": "published 2024-05-31, updated 2025-03-25 (printed on page); Doctors of Running 2024-05 from URL path. Outside window as of 2026-12-10"
     }
   }
 }

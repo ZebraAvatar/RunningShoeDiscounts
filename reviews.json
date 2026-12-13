@@ -1,6 +1,6 @@
 {
-  "_comment": "Cache of running-press review dates. These facts never change, so never look one up twice. confidence=verified means a source URL was confirmed in-session; confidence=carried means inherited from prior board prose with no source \u2014 re-verify before relying on it.",
-  "_updated": "2026-12-12",
+  "_comment": "Cache of running-press review dates. These facts never change, so never look one up twice. confidence=verified means a source URL was confirmed in-session; confidence=carried means inherited from prior board prose with no source — re-verify before relying on it.",
+  "_updated": "2026-12-13",
   "models": {
     "Topo Athletic Specter 2": {
       "pub": "Believe in the Run",
@@ -98,7 +98,7 @@
       "pub": "Road Trail Run",
       "date": "2024-12",
       "confidence": "carried",
-      "note": "MARGINAL. DoR 2025-01. Carried on RTR's EVO SL Woven review 2026-04 \u2014 same midsole/geometry, different upper. Arguably a different model."
+      "note": "MARGINAL. DoR 2025-01. Carried on RTR's EVO SL Woven review 2026-04 — same midsole/geometry, different upper. Arguably a different model."
     },
     "adidas adizero Takumi Sen 11": {
       "pub": "Doctors of Running",
@@ -116,13 +116,13 @@
       "pub": "Believe in the Run",
       "date": null,
       "confidence": "carried",
-      "note": "no date ever captured \u2014 verify"
+      "note": "no date ever captured — verify"
     },
     "Topo Athletic Atmos": {
       "pub": "RunRepeat",
       "date": null,
       "confidence": "carried",
-      "note": "no date ever captured \u2014 verify"
+      "note": "no date ever captured — verify"
     },
     "Altra Torin 8": {
       "pub": "Road Trail Run",

@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-12",
+  "_updated": "2026-12-13",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -47,7 +47,8 @@
         "2026-12-09: curl (browser UA) HTTP 403 (no raw snapshot); WebFetch of catpage-ALTRAMS.html worked. Paradigm 8 White/Black now 'Clearance -64%' $59.88/$170.00*, Olympus 6 -67% ($59.88/$185.00*), Torin 8 -31%/-43%. PDP descpage-ALPA8W1.html (link taken from grid) returned HTTP 404, sizes unreadable. Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'. Grid has 107 shoes incl. Torin 9, Vanish, Timp, Mont Blanc at list price.",
         "2026-12-10: curl 403 (empty body saved); WebFetch of catpage-ALTRAMS.html worked. Paradigm 8 no longer on grid. Clearance tags: Torin 8 -31%/-43% ($160.00*), Olympus 6 -67% ($59.88/$185.00*), Escalante Racer 2 Navy/Lime -44% ($79.88/$145.00*). Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'. Guessed Racer 2 PDP codes AER2M2 and AL2ERM4 returned 404 (real codes seen in search: AL2ERM0, AWER2M1); find codes from grid links.",
         "2026-12-11: curl 403 (empty body, not saved); WebFetch of catpage-ALTRAMS.html worked. Clearance tags: Torin 8 -31%/-43% ($160.00*), Olympus 6 -67% ($59.88/$185.00*, three colorways), Escalante Racer 2 Navy/Lime -44% ($79.88/$145.00*). Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'. Grid also lists Torin ST, Vanish Pulse, Vanish Tempo 2, Solstice XT 3, Olympus 275 HiLo, Experience Wild 3/3+, Timp 6, Timp 5 BOA, Superior 7, Mont Blanc Carbon/Speed at list price.",
-        "2026-12-12: curl 403 (no raw snapshot); WebFetch of catpage-ALTRAMS.html worked. Clearance tags: Torin 8 -31%/-43% ($160.00*), Olympus 6 -67% ($59.88/$185.00*, three colorways), Escalante Racer 2 Black -58% ($59.88/$145.00*; Navy/Lime no longer listed), Paradigm 8 Black/White -53% ($79.88/$170.00*) back on grid. Grid links: Paradigm 8 descpage-ALPA8W3.html (PDP worked: only 10.0 D 'In Stock: 1', no struck price), Racer 2 descpage-AL2ERM1.html (PDP 404), Olympus 6 AL6OLM0/AL6OLM1/AL6OLM6. Ask WebFetch for grid hrefs rather than guessing codes. Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'."
+        "2026-12-12: curl 403 (no raw snapshot); WebFetch of catpage-ALTRAMS.html worked. Clearance tags: Torin 8 -31%/-43% ($160.00*), Olympus 6 -67% ($59.88/$185.00*, three colorways), Escalante Racer 2 Black -58% ($59.88/$145.00*; Navy/Lime no longer listed), Paradigm 8 Black/White -53% ($79.88/$170.00*) back on grid. Grid links: Paradigm 8 descpage-ALPA8W3.html (PDP worked: only 10.0 D 'In Stock: 1', no struck price), Racer 2 descpage-AL2ERM1.html (PDP 404), Olympus 6 AL6OLM0/AL6OLM1/AL6OLM6. Ask WebFetch for grid hrefs rather than guessing codes. Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'.",
+        "2026-12-13: curl 403 (empty body, not saved); WebFetch of catpage-ALTRAMS.html worked (105 shoes). Clearance tags: Torin 8 -31%/-43% ($160.00*), Olympus 6 -67% ($59.88/$185.00*), Paradigm 8 Black/White -53% ($79.88/$170.00*). Escalante Racer 2 no longer listed (Escalante Racer: 'no products'). Paradigm 8 PDP descpage-ALPA8W3.html (grid link) returned 404, sizes unreadable. Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'."
       ]
     },
     {
@@ -58,7 +59,7 @@
         "https://www.zappos.com/men-running-shoes/CK_XAcABAeICAgEY.zso"
       ],
       "gotchas": [
-        "Per-size stock is JS-rendered. Plain fetch returns 'unreadable' \u2014 11 of 16 PDPs failed 2026-09-09. NEEDS PLAYWRIGHT. This is the single biggest fixable coverage gap.",
+        "Per-size stock is JS-rendered. Plain fetch returns 'unreadable' — 11 of 16 PDPs failed 2026-09-09. NEEDS PLAYWRIGHT. This is the single biggest fixable coverage gap.",
         "Per-SKU code eligibility is not observable without a cart. Price at shelf, annotate the code.",
         "2026-11-22: WebFetch of the category URL returned only a Women's title, no listings.",
         "2026-11-23: curl of the category URL returned HTTP 200 (2.1 MB) but the page title is \"Women's Shoes\" and listings include clogs; URL is not a men's running category. Needs a corrected URL and Playwright (/opt/pw-browsers absent in this environment).",
@@ -77,13 +78,14 @@
         "2026-12-09: same URL HTTP 200 (2.1 MB); snapshot saved; /opt/pw-browsers absent.",
         "2026-12-10: same URL HTTP 200 (1.6 MB), title still Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
         "2026-12-11: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
-        "2026-12-12: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent."
+        "2026-12-12: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
+        "2026-12-13: same URL HTTP 200 (2.1 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent."
       ]
     },
     {
       "name": "Sierra",
       "tier": 1,
-      "discount_exposure": "Product pages read cleanly. Main mens-running-shoes listing has returned HTTP 500 on six consecutive runs \u2014 no discovery possible.",
+      "discount_exposure": "Product pages read cleanly. Main mens-running-shoes listing has returned HTTP 500 on six consecutive runs — no discovery possible.",
       "gotchas": [
         "Size selector lists sizes but attaches no stock count.",
         "2026-11-23: curl returned HTTP 403.",
@@ -102,7 +104,8 @@
         "2026-12-09: curl HTTP 403, body saved.",
         "2026-12-10: curl HTTP 403, body saved.",
         "2026-12-11: curl HTTP 403, body saved.",
-        "2026-12-12: curl HTTP 403, body saved."
+        "2026-12-12: curl HTTP 403, body saved.",
+        "2026-12-13: curl HTTP 403, body saved."
       ]
     },
     {
@@ -136,7 +139,8 @@
         "2026-12-09: curl HTTP 403, body saved.",
         "2026-12-10: curl HTTP 403 on /us/men-running-shoes-sale, body saved.",
         "2026-12-11: curl /us/men-running-shoes-sale no HTTP response (connect failed), nothing saved.",
-        "2026-12-12: curl /us/men-running-shoes-sale HTTP 403 (3.4 KB), body saved."
+        "2026-12-12: curl /us/men-running-shoes-sale HTTP 403 (3.4 KB), body saved.",
+        "2026-12-13: curl /us/men-running-shoes-sale HTTP 403, body saved."
       ]
     },
     {
@@ -193,7 +197,8 @@
         "2026-12-09: curl HTTP 403 (768 B body saved).",
         "2026-12-10: curl hoka.com/en/us/mens-sale/ HTTP 301 then 406 (browser UA); /en/us/sale/ not retried.",
         "2026-12-11: curl hoka.com/en/us/mens-sale/ HTTP 403 (bot-challenge page, not saved).",
-        "2026-12-12: curl hoka.com/en/us/mens-sale/ HTTP 406 (11.7 KB body saved)."
+        "2026-12-12: curl hoka.com/en/us/mens-sale/ HTTP 406 (11.7 KB body saved).",
+        "2026-12-13: curl hoka.com/en/us/mens-sale/ HTTP 301 with empty body (not followed)."
       ]
     },
     {

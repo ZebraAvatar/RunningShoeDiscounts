@@ -1,6 +1,6 @@
 {
   "_comment": "Cache of running-press review dates. These facts never change, so never look one up twice. confidence=verified means a source URL was confirmed in-session; confidence=carried means inherited from prior board prose with no source \u2014 re-verify before relying on it.",
-  "_updated": "2026-12-14",
+  "_updated": "2026-12-16",
   "models": {
     "Topo Athletic Specter 2": {
       "pub": "Believe in the Run",
@@ -128,7 +128,7 @@
       "pub": "Road Trail Run",
       "date": "2025-02-10",
       "confidence": "verified",
-      "note": "outside 18-month window as of 2026-12-12"
+      "note": "outside 18-month window as of 2026-12-16 (cutoff 2025-06-16)"
     },
     "APL (all models)": {
       "pub": null,
@@ -145,7 +145,7 @@
       "pub": "RunRepeat",
       "date": "2024-09-11",
       "confidence": "verified",
-      "note": "updated 2026-02-17; iRunFar date unread (403)"
+      "note": "outside 18-month window as of 2026-12-16; iRunFar date unread (403)"
     },
     "Altra Escalante 5": {
       "pub": "RunRepeat",

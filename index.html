@@ -1,15 +1,15 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Running shoe deals — 2026-12-14</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Running shoe deals — 2026-12-16</title>
 <style>body{font:15px system-ui;max-width:960px;margin:2em auto;padding:0 1em}table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid #ccc;padding:6px;text-align:left}.alert{border:2px solid #333;padding:.6em 1em;background:#fffbe6}button{margin-right:6px}.chip{padding:1px 6px;border-radius:8px;background:#eee;margin-right:4px}</style></head><body>
-<h1>Running shoe deals — US men's 12.5 — 2026-12-14</h1>
+<h1>Running shoe deals — US men's 12.5 — 2026-12-16</h1>
 <div class="alert"><p>Best find: no row qualifies today; the largest listed discount is Altra Olympus 6 at $59.88 against a struck $185.00 (67.6324% off) on Running Warehouse, newest verified review RunRepeat 2024-09-11.</p>
-<p>Running Warehouse's Altra grid is the only retailer read; Sierra, adidas and HOKA (HTTP 403), Altra and REI (no response) could not be read, and Zappos returned a Women's Shoes page.</p>
-<p>Vanished: Altra Paradigm 8 Black/White is no longer on the Running Warehouse Altra grid (product page HTTP 404).</p></div>
+<p>Running Warehouse's Altra grid is the only retailer read; Sierra and adidas (HTTP 403), HOKA (HTTP 406) and Altra (DNS failure) could not be read, and Zappos returned a Women's Shoes page.</p>
+<p>Vanished: Altra Paradigm 8 and Escalante Racer 2 are not on the Running Warehouse Altra grid today.</p></div>
 <h2>Promotions read</h2>
 <table><tr><th>Site</th><th>What it says</th><th>Rate</th><th>Code</th><th>End date</th></tr>
 <tr><td>Running Warehouse</td><td>"Clearance -67%" (Olympus 6), "Clearance -43%" / "-31%" (Torin 8)</td><td>31%–67% per SKU</td><td>none</td><td>no end date printed</td></tr>
 <tr><td>Running Warehouse</td><td>"December Deals &amp; Gifting! 10 Offers": 25% Off Gels &amp; Drink Mix, $100 Off Puma Fast-R Nitro Elite, 20% Off All HOKA Bondi 9, Up to 56% Off Select New Balance Shoes, 25% Off Hydration Packs</td><td>as listed</td><td>none</td><td>no end date printed</td></tr>
 <tr><td>Running Warehouse</td><td>"Free 2-Day Shipping Over $50"; "On all orders over $75"; "Free Returns"; "Holiday Ground Shipping Cutoff: 12/17"</td><td>shipping / returns</td><td>none</td><td>"12/17" (ground shipping cutoff)</td></tr>
-<tr><td>Others</td><td colspan="4">Could not read: Sierra, adidas, HOKA (HTTP 403); Altra, REI (no response); Zappos category URL returns Women's Shoes.</td></tr></table>
+<tr><td>Others</td><td colspan="4">Could not read: Sierra, adidas (HTTP 403); HOKA (HTTP 406); Altra (DNS failure); REI (not fetched); Zappos category URL returns Women's Shoes.</td></tr></table>
 <h2>Deals</h2>
 <p><button onclick="f('all')">Everything</button><button onclick="f('c')">12.5 confirmed</button><button onclick="f('n')">New today</button></p>
 <table id="t"><tr><th>Shoe</th><th>Site</th><th>Price</th><th>Off</th><th>Sizes 12 / 12.5 / 13</th><th>Review</th><th>Take</th></tr>
@@ -17,15 +17,15 @@
 <h2>New since last check</h2><p>None.</p>
 <h2>Still active</h2><p>None.</p>
 <h2>Dropped / rejected</h2><ul>
-<li>Altra Paradigm 8 (Black/White): first read 2026-12-12 at $79.88 vs struck $170.00 (53.0118%); not on the grid today, product page HTTP 404.</li>
-<li>Altra Olympus 6 (Gray/Orange, Green): $59.88 vs struck $185.00 (67.6324%), newest verified review RunRepeat 2024-09-11, before the 2025-06-14 cutoff.</li>
+<li>Altra Paradigm 8 (Black/White): not on the grid today; last read 2026-12-14 as absent.</li>
+<li>Altra Olympus 6 (Gray/Orange, Green): $59.88 vs struck $185.00 (67.6324%), newest verified review RunRepeat 2024-09-11, before the 2025-06-16 cutoff.</li>
 <li>Altra Torin 8 (White/Lime $89.88; Dark Shadow, Light Gray $109.88): vs struck $160.00 (43.825% / 31.325%), newest verified review Road Trail Run 2025-02-10, before the cutoff.</li>
-<li>Altra Escalante Racer 2: "There are no products available at this time."</li>
-<li>Other Altra models on the grid: list price, no struck price or tag.</li></ul>
+<li>Altra Escalante Racer 2: not listed; Escalante Racer: "no products".</li>
+<li>Other Altra models on the grid: list price, no struck price or tag (Lone Peak 10+ tagged Pre-Order).</li></ul>
 <h2>Near-misses</h2><ul><li>None.</li></ul>
 <h2>Coverage gaps</h2><ul>
-<li>Running Warehouse: only the Altra grid read; raw HTML not snapshotted (curl HTTP 403, read via WebFetch).</li>
+<li>Running Warehouse: only the Altra grid read; raw HTML not snapshotted (curl HTTP 403, read via WebFetch); product pages not read.</li>
 <li>Zappos: category URL returns a Women's Shoes page; Playwright absent.</li>
-<li>Sierra, adidas, HOKA: HTTP 403. Altra, REI: no response.</li>
+<li>Sierra, adidas: HTTP 403. HOKA: HTTP 406. Altra: DNS failure. REI: not fetched.</li>
 <li>Nike, Brooks, Saucony, New Balance and the rest: not fetched.</li></ul>
 <script>function f(k){document.querySelectorAll('#t tr[data-n]').forEach(r=>{r.style.display=(k=='all'||(k=='c'&&r.dataset.c=='1')||(k=='n'&&r.dataset.n))?'':'none'})}</script></body></html>

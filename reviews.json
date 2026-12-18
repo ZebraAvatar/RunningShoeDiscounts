@@ -1,6 +1,6 @@
 {
   "_comment": "Cache of running-press review dates. These facts never change, so never look one up twice. confidence=verified means a source URL was confirmed in-session; confidence=carried means inherited from prior board prose with no source \u2014 re-verify before relying on it.",
-  "_updated": "2026-12-17",
+  "_updated": "2026-12-18",
   "models": {
     "Topo Athletic Specter 2": {
       "pub": "Believe in the Run",
@@ -194,6 +194,24 @@
       "date": null,
       "confidence": "verified",
       "note": "Originals/Lifestyle shoe; no running-publication review found 2026-12-17"
+    },
+    "Saucony Paramount Max": {
+      "pub": "Doctors of Running",
+      "date": "2026-05",
+      "confidence": "verified",
+      "note": "URL path /2026/05/saucony-paramount-max-review-2026; also Believe in the Run, RunRepeat, Marathon Handbook (undated in search)"
+    },
+    "Saucony Endorphin Azura": {
+      "pub": "Doctors of Running",
+      "date": "2026-01-08",
+      "confidence": "verified",
+      "note": "'Azura Marathon' not mentioned on the page; same-model match unconfirmed"
+    },
+    "Saucony Ride TR2 GTX": {
+      "pub": "Road Trail Run",
+      "date": "2024-09",
+      "confidence": "verified",
+      "note": "multi-tester review of Ride TR2; no newer found"
     }
   }
 }

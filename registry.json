@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-19",
+  "_updated": "2026-12-20",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -54,7 +54,8 @@
         "2026-12-16: curl 403; WebFetch of catpage-ALTRAMS.html works (103 items). Raw HTML cannot be snapshotted.",
         "2026-12-17: curl 403 (empty body, not saved); WebFetch of catpage-ALTRAMS.html worked (105 listings). Clearance tags: Torin 8 -31% x2 / -43% x2 ($160.00*), Olympus 6 -67% ($59.88/$185.00*), Paradigm 8 White/Black -64% ($59.88/$170.00*), Escalante Racer 2 Black -58% ($59.88/$145.00*). Paradigm 8 PDP descpage-ALPA8W1.html (href from grid) read: only 10.0 D in stock. Drawer 'December Deals & Gifting! 9 Offers'; header 'Holiday Ground Shipping Cutoff: 12/17'.",
         "2026-12-18: WebFetch of catpage-ALTRAMS.html worked; Paradigm 8 PDP ALPA8W1 worked (only 10.0 D). Curl not retried.",
-        "2026-12-19: curl catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not tried this run."
+        "2026-12-19: curl catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not tried this run.",
+        "2026-12-20: curl to catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not tried."
       ]
     },
     {
@@ -91,7 +92,8 @@
         "2026-12-16: known_good category URL still returns title \"Women's Shoes\"; 1073 percentOff strings in HTML but gender facet not men. URL needs replacing.",
         "2026-12-17: same URL HTTP 200 (2.0 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
         "2026-12-18: category URL tried at a different path; HTTP 200 (1.8 MB), snapshot saved, not parsed.",
-        "2026-12-19: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed."
+        "2026-12-19: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed.",
+        "2026-12-20: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed."
       ]
     },
     {
@@ -123,7 +125,8 @@
         "2026-12-16: curl with browser UA returned HTTP 403.",
         "2026-12-17: curl HTTP 403, body saved.",
         "2026-12-18: curl HTTP 403, body saved.",
-        "2026-12-19: curl /mens-running-shoes~2/ HTTP 403 (4.7 KB), body saved."
+        "2026-12-19: curl /mens-running-shoes~2/ HTTP 403 (4.7 KB), body saved.",
+        "2026-12-20: mens-running-shoes~1 listing HTTP 403 to curl."
       ]
     },
     {
@@ -191,7 +194,8 @@
         "2026-12-16: saucony.com/en/sale/ returns HTTP 200 to curl and WebFetch; shows Sale Price vs Regular Price per model plus JSON-LD AggregateOffer low/high per model (range spans colorways, so per-colorway price needs the PDP). Ride 19/Peregrine 16 sale ~20% off, below bar.",
         "2026-12-17: saucony.com/en/sale/ HTTP 200 (1.28 MB). Sale page lists Endorphin Elite 2 $139.95/$290.00 and Matrix $79.95/$160.00 (Matrix PDP: Originals/Lifestyle). PDP URLs work via WebFetch with href from sale page (e.g. /en/endorphin-elite-2/59824U.html?dwvar_59824U_color=S30994-172) and return a size selector with stock states. Per-colorway sizes need each colorway PDP.",
         "2026-12-18: saucony.com/en/sale/ HTTP 200 (1.28 MB), curl works; whole page parsed (not truncated) with 'Sale Price $X Regular Price $Y' text per tile. Tiles include men's and women's; check breadcrumb. PDP via WebFetch with href from sale page gives sizes and stock counts; per-colorway. JSON-LD gives AggregateOffer ranges only.",
-        "2026-12-19: sale page HTTP 200 via curl (1.31 MB); same 29 tiles/prices as 12-18. PDP via curl (browser UA) returns 200 and embeds JSON #productDimensionsAndVariations-<id> with inventory (status/quantity) and variations (id->size/width) \u2014 deterministic size read, no WebFetch needed. Page lists 'Today's Offers: There are no promotions running at this time' alongside DASH banner text."
+        "2026-12-19: sale page HTTP 200 via curl (1.31 MB); same 29 tiles/prices as 12-18. PDP via curl (browser UA) returns 200 and embeds JSON #productDimensionsAndVariations-<id> with inventory (status/quantity) and variations (id->size/width) \u2014 deterministic size read, no WebFetch needed. Page lists 'Today's Offers: There are no promotions running at this time' alongside DASH banner text.",
+        "2026-12-20: sale page HTTP 200 via curl (1.31 MB), same 29 tiles/prices as 12-19; PDP JSON size read worked for both tracked colorways. DASH free-shipping terms print 12/11/2026 through 12/21/2026."
       ]
     },
     {
@@ -210,7 +214,8 @@
         "2026-12-16: curl with browser UA returned HTTP 403.",
         "2026-12-17: curl HTTP 403, body saved.",
         "2026-12-18: curl HTTP 403, body saved.",
-        "2026-12-19: curl brooksrunning.com/en_us/mens-running-shoes/sale/ HTTP 403."
+        "2026-12-19: curl brooksrunning.com/en_us/mens-running-shoes/sale/ HTTP 403.",
+        "2026-12-20: mens-sale-running-shoes HTTP 403 to curl."
       ]
     },
     {
@@ -242,7 +247,8 @@
         "2026-12-16: curl with browser UA returned HTTP 403.",
         "2026-12-17: curl HTTP 403, body saved.",
         "2026-12-18: curl HTTP 403, body saved.",
-        "2026-12-19: curl hoka.com/en/us/sale/ HTTP 403 (768 B JS challenge), body saved."
+        "2026-12-19: curl hoka.com/en/us/sale/ HTTP 403 (768 B JS challenge), body saved.",
+        "2026-12-20: hoka.com/en/us/sale/ HTTP 403 (bot-challenge page) to curl."
       ]
     },
     {

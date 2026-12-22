@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-21",
+  "_updated": "2026-12-22",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -56,7 +56,8 @@
         "2026-12-18: WebFetch of catpage-ALTRAMS.html worked; Paradigm 8 PDP ALPA8W1 worked (only 10.0 D). Curl not retried.",
         "2026-12-19: curl catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not tried this run.",
         "2026-12-20: curl to catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not tried.",
-        "2026-12-21: curl to catpage-ALTRAMS.html HTTP 403 (empty body)."
+        "2026-12-21: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
+        "2026-12-22: curl to catpage-ALTRAMS.html HTTP 403 (empty body)."
       ]
     },
     {
@@ -67,7 +68,7 @@
         "https://www.zappos.com/men-running-shoes/CK_XAcABAeICAgEY.zso"
       ],
       "gotchas": [
-        "Per-size stock is JS-rendered. Plain fetch returns 'unreadable' — 11 of 16 PDPs failed 2026-09-09. NEEDS PLAYWRIGHT. This is the single biggest fixable coverage gap.",
+        "Per-size stock is JS-rendered. Plain fetch returns 'unreadable' \u2014 11 of 16 PDPs failed 2026-09-09. NEEDS PLAYWRIGHT. This is the single biggest fixable coverage gap.",
         "Per-SKU code eligibility is not observable without a cart. Price at shelf, annotate the code.",
         "2026-11-22: WebFetch of the category URL returned only a Women's title, no listings.",
         "2026-11-23: curl of the category URL returned HTTP 200 (2.1 MB) but the page title is \"Women's Shoes\" and listings include clogs; URL is not a men's running category. Needs a corrected URL and Playwright (/opt/pw-browsers absent in this environment).",
@@ -94,13 +95,14 @@
         "2026-12-17: same URL HTTP 200 (2.0 MB), title Women's Shoes; snapshot saved; /opt/pw-browsers absent.",
         "2026-12-18: category URL tried at a different path; HTTP 200 (1.8 MB), snapshot saved, not parsed.",
         "2026-12-19: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed.",
-        "2026-12-20: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed."
+        "2026-12-20: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed.",
+        "2026-12-22: same URL HTTP 200 (2.0 MB), snapshot saved; not parsed."
       ]
     },
     {
       "name": "Sierra",
       "tier": 1,
-      "discount_exposure": "Product pages read cleanly. Main mens-running-shoes listing has returned HTTP 500 on six consecutive runs — no discovery possible.",
+      "discount_exposure": "Product pages read cleanly. Main mens-running-shoes listing has returned HTTP 500 on six consecutive runs \u2014 no discovery possible.",
       "gotchas": [
         "Size selector lists sizes but attaches no stock count.",
         "2026-11-23: curl returned HTTP 403.",
@@ -128,7 +130,8 @@
         "2026-12-18: curl HTTP 403, body saved.",
         "2026-12-19: curl /mens-running-shoes~2/ HTTP 403 (4.7 KB), body saved.",
         "2026-12-20: mens-running-shoes~1 listing HTTP 403 to curl.",
-        "2026-12-21: curl to sierra.com mens running shoes HTTP 403."
+        "2026-12-21: curl to sierra.com mens running shoes HTTP 403.",
+        "2026-12-22: curl to mens-running-shoes~1 HTTP 403, body saved."
       ]
     },
     {
@@ -196,9 +199,10 @@
         "2026-12-16: saucony.com/en/sale/ returns HTTP 200 to curl and WebFetch; shows Sale Price vs Regular Price per model plus JSON-LD AggregateOffer low/high per model (range spans colorways, so per-colorway price needs the PDP). Ride 19/Peregrine 16 sale ~20% off, below bar.",
         "2026-12-17: saucony.com/en/sale/ HTTP 200 (1.28 MB). Sale page lists Endorphin Elite 2 $139.95/$290.00 and Matrix $79.95/$160.00 (Matrix PDP: Originals/Lifestyle). PDP URLs work via WebFetch with href from sale page (e.g. /en/endorphin-elite-2/59824U.html?dwvar_59824U_color=S30994-172) and return a size selector with stock states. Per-colorway sizes need each colorway PDP.",
         "2026-12-18: saucony.com/en/sale/ HTTP 200 (1.28 MB), curl works; whole page parsed (not truncated) with 'Sale Price $X Regular Price $Y' text per tile. Tiles include men's and women's; check breadcrumb. PDP via WebFetch with href from sale page gives sizes and stock counts; per-colorway. JSON-LD gives AggregateOffer ranges only.",
-        "2026-12-19: sale page HTTP 200 via curl (1.31 MB); same 29 tiles/prices as 12-18. PDP via curl (browser UA) returns 200 and embeds JSON #productDimensionsAndVariations-<id> with inventory (status/quantity) and variations (id->size/width) — deterministic size read, no WebFetch needed. Page lists 'Today's Offers: There are no promotions running at this time' alongside DASH banner text.",
+        "2026-12-19: sale page HTTP 200 via curl (1.31 MB); same 29 tiles/prices as 12-18. PDP via curl (browser UA) returns 200 and embeds JSON #productDimensionsAndVariations-<id> with inventory (status/quantity) and variations (id->size/width) \u2014 deterministic size read, no WebFetch needed. Page lists 'Today's Offers: There are no promotions running at this time' alongside DASH banner text.",
         "2026-12-20: sale page HTTP 200 via curl (1.31 MB), same 29 tiles/prices as 12-19; PDP JSON size read worked for both tracked colorways. DASH free-shipping terms print 12/11/2026 through 12/21/2026.",
-        "2026-12-21: sale page HTTP 200 via curl (1.32 MB), same 29 tiles/prices as 12-20; PDP JSON size read worked for both tracked colorways. DASH free-shipping terms still print 12/11/2026 through 12/21/2026. Elite 2 S30994-172 in-stock sizes now 4 and 5 only."
+        "2026-12-21: sale page HTTP 200 via curl (1.32 MB), same 29 tiles/prices as 12-20; PDP JSON size read worked for both tracked colorways. DASH free-shipping terms still print 12/11/2026 through 12/21/2026. Elite 2 S30994-172 in-stock sizes now 4 and 5 only.",
+        "2026-12-22: sale page HTTP 200 via curl (1.25 MB), 26 distinct tiles. Endorphin Elite 2 and Men's Ride TR2 GTX no longer listed; Elite 2 PDP (endorphin-elite-2/59824U.html?dwvar_59824U_color=S30994-172) HTTP 404. Men's Paramount Max PDP path is /en/paramount-max-sweater-weather/61330M.html?dwvar_61330M_color=S101162-1015 (HTTP 200; /en/paramount-max/61330M.html gives 301). Sizes 12/12.5/13 M in stock (35/31/29). DASH terms still print 12/11/2026 through 12/21/2026."
       ]
     },
     {
@@ -219,7 +223,8 @@
         "2026-12-18: curl HTTP 403, body saved.",
         "2026-12-19: curl brooksrunning.com/en_us/mens-running-shoes/sale/ HTTP 403.",
         "2026-12-20: mens-sale-running-shoes HTTP 403 to curl.",
-        "2026-12-21: curl to brooksrunning.com mens sale HTTP 403."
+        "2026-12-21: curl to brooksrunning.com mens sale HTTP 403.",
+        "2026-12-22: curl to mens-sale-running-shoes HTTP 403, body saved."
       ]
     },
     {
@@ -253,7 +258,8 @@
         "2026-12-18: curl HTTP 403, body saved.",
         "2026-12-19: curl hoka.com/en/us/sale/ HTTP 403 (768 B JS challenge), body saved.",
         "2026-12-20: hoka.com/en/us/sale/ HTTP 403 (bot-challenge page) to curl.",
-        "2026-12-21: curl to hoka.com/en/us/mens-sale/ HTTP 301 with empty body (redirect not followed)."
+        "2026-12-21: curl to hoka.com/en/us/mens-sale/ HTTP 301 with empty body (redirect not followed).",
+        "2026-12-22: curl to hoka.com/en/us/mens-sale/ HTTP 301, empty body."
       ]
     },
     {

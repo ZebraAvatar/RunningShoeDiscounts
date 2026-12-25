@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-24",
+  "_updated": "2026-12-25",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -59,7 +59,8 @@
         "2026-12-21: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
         "2026-12-22: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
         "2026-12-23: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
-        "2026-12-24: curl to catpage-ALTRAMS.html HTTP 403 (empty body)."
+        "2026-12-24: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
+        "2026-12-25: curl to catpage-ALTRAMS.html HTTP 403 (empty body)."
       ]
     },
     {
@@ -100,7 +101,8 @@
         "2026-12-20: same URL HTTP 200 (2.0 MB), title still Women's Shoes; snapshot saved; not parsed.",
         "2026-12-22: same URL HTTP 200 (2.0 MB), snapshot saved; not parsed.",
         "2026-12-23: same URL HTTP 200 (2.0 MB), snapshot saved; not parsed.",
-        "2026-12-24: same URL HTTP 200 (2.0 MB) but title is \"Women's Shoes Latest Styles\"; not a men's running listing, URL needs rediscovery."
+        "2026-12-24: same URL HTTP 200 (2.0 MB) but title is \"Women's Shoes Latest Styles\"; not a men's running listing, URL needs rediscovery.",
+        "2026-12-25: same URL HTTP 200 (2.0 MB), title \"Women's Shoes Latest Styles\"; snapshot saved; not a men's running listing, URL needs rediscovery."
       ]
     },
     {
@@ -137,7 +139,8 @@
         "2026-12-21: curl to sierra.com mens running shoes HTTP 403.",
         "2026-12-22: curl to mens-running-shoes~1 HTTP 403, body saved.",
         "2026-12-23: curl to mens-running-shoes~1 HTTP 403, body saved.",
-        "2026-12-24: curl to mens-running-shoes~1 HTTP 403, body saved."
+        "2026-12-24: curl to mens-running-shoes~1 HTTP 403, body saved.",
+        "2026-12-25: curl to mens-running-shoes~1 HTTP 403, body saved."
       ]
     },
     {
@@ -182,7 +185,8 @@
         "2026-12-18: curl HTTP 403, body saved.",
         "2026-12-19: curl adidas.com/us/men-running-shoes no response (000).",
         "2026-12-23: curl to /us/men-running-shoes-sale no HTTP response (000).",
-        "2026-12-24: curl to /us/men-running-shoes-sale HTTP 403 (3.4 KB)."
+        "2026-12-24: curl to /us/men-running-shoes-sale HTTP 403 (3.4 KB).",
+        "2026-12-25: curl to /us/men-running-shoes-sale HTTP 403 (3.4 KB), body saved."
       ]
     },
     {
@@ -212,7 +216,8 @@
         "2026-12-21: sale page HTTP 200 via curl (1.32 MB), same 29 tiles/prices as 12-20; PDP JSON size read worked for both tracked colorways. DASH free-shipping terms still print 12/11/2026 through 12/21/2026. Elite 2 S30994-172 in-stock sizes now 4 and 5 only.",
         "2026-12-22: sale page HTTP 200 via curl (1.25 MB), 26 distinct tiles. Endorphin Elite 2 and Men's Ride TR2 GTX no longer listed; Elite 2 PDP (endorphin-elite-2/59824U.html?dwvar_59824U_color=S30994-172) HTTP 404. Men's Paramount Max PDP path is /en/paramount-max-sweater-weather/61330M.html?dwvar_61330M_color=S101162-1015 (HTTP 200; /en/paramount-max/61330M.html gives 301). Sizes 12/12.5/13 M in stock (35/31/29). DASH terms still print 12/11/2026 through 12/21/2026.",
         "2026-12-23: sale page HTTP 200 via curl (1.22 MB); prints \"96 Products\" with a Load More button, first page ~44 tiles (men's Paramount Max $139.95/$200.00 unchanged). Daikanyama Endorphin Elite 3 now $174.95/$290.00 but PDP 61308U is titled Women (sizes from 3.5). Paramount Max PDP JSON: 12/12.5/13 M in stock (35/31/28). DASH banner no longer printed; Today's Offers prints \"no promotions running at this time\".",
-        "2026-12-24: sale page HTTP 200 (1.22 MB), \"96 Products\", Load More not followed. Paramount Max PDP 61330M HTTP 200, JSON lists per-size isAvailable and quantity (12/12.5/13 M: 34/31/28). Endorphin Elite 3 men's tile is 61243U (PDP /en/endorphin-elite-3/61243U.html?dwvar_61243U_color=S100981-1026, HTTP 200); sale tile prints a price range; Owl|Black has 12/12.5/13 sold out. DASH banner still absent."
+        "2026-12-24: sale page HTTP 200 (1.22 MB), \"96 Products\", Load More not followed. Paramount Max PDP 61330M HTTP 200, JSON lists per-size isAvailable and quantity (12/12.5/13 M: 34/31/28). Endorphin Elite 3 men's tile is 61243U (PDP /en/endorphin-elite-3/61243U.html?dwvar_61243U_color=S100981-1026, HTTP 200); sale tile prints a price range; Owl|Black has 12/12.5/13 sold out. DASH banner still absent.",
+        "2026-12-25: sale page HTTP 200 (1.22 MB), prints \"96 Products\", Load More not followed. Men's Paramount Max PDP 61330M JSON: 12/12.5/13 M in stock (33/31/27). Endorphin Elite 3 tile prints range $174.95 - $290.00; PDP 61243U (HTTP 200) lists 12.5 sold out in all six colorways (12 in stock on S100981-1021 and -1024 only). Promo block prints Winter Sale up to 50%, 25% email/text sign-up, 25% ID.me, 15% next purchase over $75; 'Today's Offers' prints no promotions running."
       ]
     },
     {
@@ -236,7 +241,8 @@
         "2026-12-21: curl to brooksrunning.com mens sale HTTP 403.",
         "2026-12-22: curl to mens-sale-running-shoes HTTP 403, body saved.",
         "2026-12-23: curl to mens-sale-running-shoes HTTP 403, body saved.",
-        "2026-12-24: curl to mens-sale-running-shoes HTTP 403, body saved."
+        "2026-12-24: curl to mens-sale-running-shoes HTTP 403, body saved.",
+        "2026-12-25: curl to mens-sale-running-shoes HTTP 403 (429 B), body saved."
       ]
     },
     {
@@ -273,7 +279,8 @@
         "2026-12-21: curl to hoka.com/en/us/mens-sale/ HTTP 301 with empty body (redirect not followed).",
         "2026-12-22: curl to hoka.com/en/us/mens-sale/ HTTP 301, empty body.",
         "2026-12-23: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved.",
-        "2026-12-24: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved."
+        "2026-12-24: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved.",
+        "2026-12-25: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved."
       ]
     },
     {

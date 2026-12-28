@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-27",
+  "_updated": "2026-12-28",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -60,7 +60,8 @@
         "2026-12-22: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
         "2026-12-23: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
         "2026-12-24: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
-        "2026-12-25: curl to catpage-ALTRAMS.html HTTP 403 (empty body)."
+        "2026-12-25: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
+        "2026-12-28: curl to catpage-ALTRAMS.html HTTP 403 (empty body)."
       ]
     },
     {
@@ -102,7 +103,8 @@
         "2026-12-22: same URL HTTP 200 (2.0 MB), snapshot saved; not parsed.",
         "2026-12-23: same URL HTTP 200 (2.0 MB), snapshot saved; not parsed.",
         "2026-12-24: same URL HTTP 200 (2.0 MB) but title is \"Women's Shoes Latest Styles\"; not a men's running listing, URL needs rediscovery.",
-        "2026-12-25: same URL HTTP 200 (2.0 MB), title \"Women's Shoes Latest Styles\"; snapshot saved; not a men's running listing, URL needs rediscovery."
+        "2026-12-25: same URL HTTP 200 (2.0 MB), title \"Women's Shoes Latest Styles\"; snapshot saved; not a men's running listing, URL needs rediscovery.",
+        "2026-12-28: same URL HTTP 200 (2.2 MB), title \"Women's Shoes Latest Styles\"; snapshot saved; not a men's running listing, URL needs rediscovery."
       ]
     },
     {
@@ -140,7 +142,8 @@
         "2026-12-22: curl to mens-running-shoes~1 HTTP 403, body saved.",
         "2026-12-23: curl to mens-running-shoes~1 HTTP 403, body saved.",
         "2026-12-24: curl to mens-running-shoes~1 HTTP 403, body saved.",
-        "2026-12-25: curl to mens-running-shoes~1 HTTP 403, body saved."
+        "2026-12-25: curl to mens-running-shoes~1 HTTP 403, body saved.",
+        "2026-12-28: curl to mens-running-shoes~1 HTTP 403."
       ]
     },
     {
@@ -187,7 +190,8 @@
         "2026-12-23: curl to /us/men-running-shoes-sale no HTTP response (000).",
         "2026-12-24: curl to /us/men-running-shoes-sale HTTP 403 (3.4 KB).",
         "2026-12-25: curl to /us/men-running-shoes-sale HTTP 403 (3.4 KB), body saved.",
-        "2026-12-27: curl to adidas.com/us/men-running-shoes gave no connection (HTTP 000)."
+        "2026-12-27: curl to adidas.com/us/men-running-shoes gave no connection (HTTP 000).",
+        "2026-12-28: curl to adidas.com/us/men-running-shoes no connection (HTTP 000)."
       ]
     },
     {
@@ -220,7 +224,8 @@
         "2026-12-24: sale page HTTP 200 (1.22 MB), \"96 Products\", Load More not followed. Paramount Max PDP 61330M HTTP 200, JSON lists per-size isAvailable and quantity (12/12.5/13 M: 34/31/28). Endorphin Elite 3 men's tile is 61243U (PDP /en/endorphin-elite-3/61243U.html?dwvar_61243U_color=S100981-1026, HTTP 200); sale tile prints a price range; Owl|Black has 12/12.5/13 sold out. DASH banner still absent.",
         "2026-12-25: sale page HTTP 200 (1.22 MB), prints \"96 Products\", Load More not followed. Men's Paramount Max PDP 61330M JSON: 12/12.5/13 M in stock (33/31/27). Endorphin Elite 3 tile prints range $174.95 - $290.00; PDP 61243U (HTTP 200) lists 12.5 sold out in all six colorways (12 in stock on S100981-1021 and -1024 only). Promo block prints Winter Sale up to 50%, 25% email/text sign-up, 25% ID.me, 15% next purchase over $75; 'Today's Offers' prints no promotions running.",
         "2026-12-26: sale page prints '96 Products' while filter panel says 261 Products; first page of tiles only (Load More not followed). Men's PDPs return HTTP 200 to curl with browser UA; per-size isAvailable flags are in embedded JSON per color (size/isAvailable). Tiles with a price range span colorways/genders.",
-        "2026-12-27: sale page HTTP 200 (1.22 MB), prints '96 Products' (filter panel 259), 48 tiles read, Load More not followed. Men's PDPs 61330M and 61243U HTTP 200 via curl; embedded JSON after id=productDimensionsAndVariations-<id> has trailing content, so parse with json.JSONDecoder().raw_decode, not a regex-captured block. Paramount Max 12/12.5/13 M: 30/26/23. Elite 3 12.5 and 13 sold out in all six colorways."
+        "2026-12-27: sale page HTTP 200 (1.22 MB), prints '96 Products' (filter panel 259), 48 tiles read, Load More not followed. Men's PDPs 61330M and 61243U HTTP 200 via curl; embedded JSON after id=productDimensionsAndVariations-<id> has trailing content, so parse with json.JSONDecoder().raw_decode, not a regex-captured block. Paramount Max 12/12.5/13 M: 30/26/23. Elite 3 12.5 and 13 sold out in all six colorways.",
+        "2026-12-28: sale page HTTP 200 (1.22 MB), prints '96 Products' (filter panel 259), 26 tiles read, Load More not followed. Paramount Max PDP 61330M curl HTTP 200; 12/12.5/13 M: 30/25/23. Elite 3 tile prints '$174.95 - $290.00'; PDP 61243U 12.5 and 13 sold out in all six colorways (12 in stock on two). Today's Offers prints no promotions running."
       ]
     },
     {
@@ -228,7 +233,8 @@
       "tier": 2,
       "discount_exposure": "mens-sale-running-shoes category.",
       "gotchas": [
-        "Never exposes per-size stock to a plain fetch. Try Playwright."
+        "Never exposes per-size stock to a plain fetch. Try Playwright.",
+        "2026-12-28: mens-sale-running-shoes HTTP 200 (1.0 MB), no <title> and no product tiles in text; could not read."
       ]
     },
     {
@@ -245,7 +251,8 @@
         "2026-12-22: curl to mens-sale-running-shoes HTTP 403, body saved.",
         "2026-12-23: curl to mens-sale-running-shoes HTTP 403, body saved.",
         "2026-12-24: curl to mens-sale-running-shoes HTTP 403, body saved.",
-        "2026-12-25: curl to mens-sale-running-shoes HTTP 403 (429 B), body saved."
+        "2026-12-25: curl to mens-sale-running-shoes HTTP 403 (429 B), body saved.",
+        "2026-12-28: curl to mens-sale-running-shoes HTTP 403 (427 B)."
       ]
     },
     {
@@ -283,7 +290,8 @@
         "2026-12-22: curl to hoka.com/en/us/mens-sale/ HTTP 301, empty body.",
         "2026-12-23: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved.",
         "2026-12-24: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved.",
-        "2026-12-25: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved."
+        "2026-12-25: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved.",
+        "2026-12-28: curl to hoka.com/en/us/mens-sale/ HTTP 403 (768 B)."
       ]
     },
     {
@@ -296,7 +304,9 @@
       "name": "New Balance",
       "tier": 2,
       "status": "sale URL 404s / prior 403s",
-      "gotchas": []
+      "gotchas": [
+        "2026-12-28: curl to newbalance.com/sale/men/shoes/running/ HTTP 403 (634 B)."
+      ]
     },
     {
       "name": "Joe's New Balance Outlet",

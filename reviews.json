@@ -1,6 +1,6 @@
 {
   "_comment": "Cache of running-press review dates. These facts never change, so never look one up twice. confidence=verified means a source URL was confirmed in-session; confidence=carried means inherited from prior board prose with no source \u2014 re-verify before relying on it.",
-  "_updated": "2026-12-18",
+  "_updated": "2026-12-30",
   "models": {
     "Topo Athletic Specter 2": {
       "pub": "Believe in the Run",
@@ -212,6 +212,24 @@
       "date": "2024-09",
       "confidence": "verified",
       "note": "multi-tester review of Ride TR2; no newer found"
+    },
+    "Nike Pegasus 42": {
+      "pub": "Road Trail Run",
+      "date": "2026-03",
+      "confidence": "verified",
+      "note": "URL path /2026/03/nike-pegasus-42-review-4-comparisons; also iRunFar, The Run Testers, RunRepeat"
+    },
+    "Nike Structure Plus": {
+      "pub": "Outside Run",
+      "date": "2026-01 or later",
+      "confidence": "verified",
+      "note": "Outside Run review published after Jan 8 2026 specialty launch; also RunRepeat, RTINGS"
+    },
+    "Nike Vaporfly 4": {
+      "pub": "Doctors of Running",
+      "date": "2025-03",
+      "confidence": "verified",
+      "note": "Road Trail Run 2025-04; no review dated after 2025-06-30 seen in search 2026-12-30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "_comment": "Site registry. How each site exposes discounts, what works, what doesn't. Update every run. A starting point, not a whitelist.",
-  "_updated": "2026-12-31",
+  "_updated": "2027-01-01",
   "sites": [
     {
       "name": "Running Warehouse",
@@ -63,7 +63,8 @@
         "2026-12-25: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
         "2026-12-28: curl to catpage-ALTRAMS.html HTTP 403 (empty body).",
         "2026-12-29: curl catpage-ALTRAMS.html HTTP 403, empty body.",
-        "2026-12-31: curl to catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not available this run."
+        "2026-12-31: curl to catpage-ALTRAMS.html HTTP 403 (empty body); WebFetch not available this run.",
+        "2027-01-01: plain curl with browser UA returned HTTP 403 (RW catpage-ALTRAMS 403, empty body); could not read."
       ]
     },
     {
@@ -109,7 +110,8 @@
         "2026-12-28: same URL HTTP 200 (2.2 MB), title \"Women's Shoes Latest Styles\"; snapshot saved; not a men's running listing, URL needs rediscovery.",
         "2026-12-29: same men-running-shoes URL HTTP 200 (2.1 MB), title \"Women's Shoes Latest Styles\"; could not read as a men's running listing.",
         "2026-12-30: known URL returns title \"Women's Shoes Latest Styles\"; not a men's running listing.",
-        "2026-12-31: same men-running-shoes URL HTTP 200 (2.1 MB), title still Women's Shoes; snapshot saved."
+        "2026-12-31: same men-running-shoes URL HTTP 200 (2.1 MB), title still Women's Shoes; snapshot saved.",
+        "2027-01-01: same men-running-shoes URL HTTP 200 (2.05 MB); not read as a men's running listing (title unchanged per prior runs)."
       ]
     },
     {
@@ -150,7 +152,8 @@
         "2026-12-25: curl to mens-running-shoes~1 HTTP 403, body saved.",
         "2026-12-28: curl to mens-running-shoes~1 HTTP 403.",
         "2026-12-29: curl to mens-running-shoes~1 HTTP 403.",
-        "2026-12-31: curl to mens-running-shoes~1 HTTP 403."
+        "2026-12-31: curl to mens-running-shoes~1 HTTP 403.",
+        "2027-01-01: plain curl with browser UA returned HTTP 403; could not read."
       ]
     },
     {
@@ -235,7 +238,8 @@
         "2026-12-28: sale page HTTP 200 (1.22 MB), prints '96 Products' (filter panel 259), 26 tiles read, Load More not followed. Paramount Max PDP 61330M curl HTTP 200; 12/12.5/13 M: 30/25/23. Elite 3 tile prints '$174.95 - $290.00'; PDP 61243U 12.5 and 13 sold out in all six colorways (12 in stock on two). Today's Offers prints no promotions running.",
         "2026-12-29: sale page HTTP 200 (1.22 MB), prints '96 Products' (filter panel 259), ~50 tiles read, Load More not followed. Tiles with price ranges only ('price $X - $Y') need the PDP: ProGrid Triumph 4, ProGrid Omni 9, ProGrid Guide 7, ProGrid V2, ProGrid Ride 1, Kinvara 1 PDP breadcrumbs all read 'Lifestyle' (not running). Men's Paramount Max PDP 61330M HTTP 200: 12/12.5/13 M in stock 29/25/21. Elite 3 PDP 61243U: 12.5 and 13 sold out in all six colorways, 12 in stock on two (21, 5). PDP breadcrumb (Lifestyle vs Men/Models) is a deterministic running-vs-lifestyle signal.",
         "2026-12-30: PDP https://www.saucony.com/en/paramount-max-sweater-weather/61330M.html returned 200 with per-size inventory JSON (size, quantity, IN_STOCK) via plain curl.",
-        "2026-12-31: sale page HTTP 200 (1.22 MB), 47 distinct tiles, product-pricing div gives Sale/Regular or range; PDP JSON read worked for Paramount Max 61330M and Endorphin Elite 3 61243U (6 colorways). 'Load More' not followed (96 products)."
+        "2026-12-31: sale page HTTP 200 (1.22 MB), 47 distinct tiles, product-pricing div gives Sale/Regular or range; PDP JSON read worked for Paramount Max 61330M and Endorphin Elite 3 61243U (6 colorways). 'Load More' not followed (96 products).",
+        "2027-01-01: sale page HTTP 200 (1.24 MB), prints '96 Products' (filter panel 259), first-page tiles only. PDP price is in class=\"price-container\" per colorway (dwvar_<id>_color=...); tile range spans colorways. Elite 3 61243U: only S100981-1026 is discounted ($174.95 vs $290.00) and 12/12.5/13 are sold out there; the colorways with 12.5 in stock print $290.00 or $295.00. Paramount Max PDP JSON 12/12.5/13 M: 25/24/19. Promo block prints Winter Sale up to 50%, 25% email/text, 25% ID.me, 15% next purchase over $75, New Year's Sale; Today's Offers prints no promotions running."
       ]
     },
     {
@@ -247,7 +251,8 @@
         "2026-12-28: mens-sale-running-shoes HTTP 200 (1.0 MB), no <title> and no product tiles in text; could not read.",
         "2026-12-29: mens-sale-running-shoes HTTP 200 (1.0 MB), no <title>, no product tiles in text; could not read.",
         "2026-12-30: PDP size availability is JS-rendered (HTML only has catalogue status ACTIVE); no Playwright/Chromium in this runner, so sizes unverified. Only page 1 of 7 read.",
-        "2026-12-31: listing HTTP 200 (1.1 MB), 216 colorways parsed from embedded JSON (copy.title, prices.currentPrice/initialPrice). Size selectors read with system Chromium: `chromium --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --dump-dom <PDP url>`; inputs id=grid-selector-input-<size>, aria-disabled=\"true\" = sold out. No Playwright python module and no /opt/pw-browsers, but /usr/bin/chromium exists. Page 1 of 7 only."
+        "2026-12-31: listing HTTP 200 (1.1 MB), 216 colorways parsed from embedded JSON (copy.title, prices.currentPrice/initialPrice). Size selectors read with system Chromium: `chromium --headless=new --no-sandbox --disable-gpu --virtual-time-budget=15000 --dump-dom <PDP url>`; inputs id=grid-selector-input-<size>, aria-disabled=\"true\" = sold out. No Playwright python module and no /opt/pw-browsers, but /usr/bin/chromium exists. Page 1 of 7 only.",
+        "2027-01-01: listing HTTP 200 (1.1 MB), 215 colorways parsed (regex over productCode/copy/prices.currentPrice/initialPrice; 'totalPages':7 printed), page 1 only. Size selectors read with /usr/bin/chromium --headless=new --dump-dom (about 25-40 s per PDP; run PDPs in the background, a 5-PDP loop exceeds 120 s). Same six qualifying colorways as 2026-12-31."
       ]
     },
     {
@@ -267,7 +272,8 @@
         "2026-12-25: curl to mens-sale-running-shoes HTTP 403 (429 B), body saved.",
         "2026-12-28: curl to mens-sale-running-shoes HTTP 403 (427 B).",
         "2026-12-29: curl brooksrunning.com men's sale HTTP 403 (425 B), Akamai.",
-        "2026-12-31: curl to brooksrunning.com mens running (isOnSale pref) HTTP 403."
+        "2026-12-31: curl to brooksrunning.com mens running (isOnSale pref) HTTP 403.",
+        "2027-01-01: plain curl with browser UA returned HTTP 403; could not read."
       ]
     },
     {
@@ -308,7 +314,8 @@
         "2026-12-25: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B), body saved.",
         "2026-12-28: curl to hoka.com/en/us/mens-sale/ HTTP 403 (768 B).",
         "2026-12-29: curl -L to hoka.com/en/us/mens-sale/ HTTP 403 (768 B).",
-        "2026-12-31: curl -L to hoka.com/en/us/mens-sale/ HTTP 403."
+        "2026-12-31: curl -L to hoka.com/en/us/mens-sale/ HTTP 403.",
+        "2027-01-01: plain curl with browser UA returned HTTP 403; could not read."
       ]
     },
     {
@@ -324,7 +331,8 @@
       "gotchas": [
         "2026-12-28: curl to newbalance.com/sale/men/shoes/running/ HTTP 403 (634 B).",
         "2026-12-29: curl newbalance.com/sale/men/shoes/running/ HTTP 403 (632 B).",
-        "2026-12-31: curl to newbalance.com men's running sale HTTP 403."
+        "2026-12-31: curl to newbalance.com men's running sale HTTP 403.",
+        "2027-01-01: plain curl with browser UA returned HTTP 403; could not read."
       ]
     },
     {
